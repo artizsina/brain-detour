@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b1b80"/>
+      <stop offset="1" stop-color="#080c22"/>
+    </linearGradient>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="90" y1="90" x2="420" y2="420">
+      <stop offset="0" stop-color="#b09bff"/>
+      <stop offset="0.5" stop-color="#5b9dfb"/>
+      <stop offset="1" stop-color="#2adbc6"/>
+    </linearGradient>
+    <!-- Cuts the road's edges and the folds out of the brain, so any background shows through. -->
+    <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+      <path d="M0 0H512V512H0Z" fill="#fff"/>
+      <g fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+        <path stroke-width="15" d="M80 200C104 192 126 200 136 218M137 390C134 366 146 348 168 344M432 200C410 196 398 202 390 214M375 390C378 376 377 366 372 358"/>
+        <path stroke-width="72" d="M256 446V384A30 30 0 0 1 286 354H300A30 30 0 0 0 330 324V212A30 30 0 0 0 300 182H286A30 30 0 0 1 256 152V74M210 116L256 70L302 116"/>
+      </g>
+    </mask>
+  </defs>
+  <rect id="tile" width="512" height="512" rx="112" fill="url(#bg)"/>
+  <g id="mark" transform="translate(12.8 13.8) scale(.95)">
+    <!-- Two halves of a brain -->
+    <path mask="url(#cut)" fill="url(#g)" d="M256 134C234 104 180 98 154 124C108 120 74 156 82 200C44 222 42 280 76 304C62 350 96 390 138 388C156 430 226 436 256 402C286 436 356 430 374 388C416 390 450 350 436 304C470 280 468 222 430 200C438 156 404 120 358 124C332 98 278 104 256 134Z"/>
+    <!-- The road between them takes a detour around the sign -->
+    <path fill="none" stroke="#fff" stroke-width="33" stroke-linecap="round" stroke-linejoin="round" d="M256 446V384A30 30 0 0 1 286 354H300A30 30 0 0 0 330 324V212A30 30 0 0 0 300 182H286A30 30 0 0 1 256 152V74M210 116L256 70L302 116"/>
+    <path fill="#fbbf24" stroke="#fbbf24" stroke-width="12" stroke-linejoin="round" d="M243 237L274 268L243 299L212 268Z"/>
+  </g>
+</svg>
